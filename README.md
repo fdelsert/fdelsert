@@ -1,7 +1,8 @@
-# Hi, I'm Frédéric 👋  
-**Freelance Backend Engineer** – Java/JVM • Go • Kafka  
-Event-driven & streaming specialist  
-France – Available in November 2026
+# Hi, I'm Frédéric 👋
+**Freelance Backend Engineer** – Java/Kotlin • Spring Boot • Kafka  
+Event-driven & streaming architectures
+📍 Brittany, France – **Remote** · 🗓️ Available from **January 2027**  
+📫 [LinkedIn](https://www.linkedin.com/in/fdelsert) · [frederic-delsert.com](https://frederic-delsert.com)
 
 ### Core stack
 Languages  
@@ -29,6 +30,12 @@ Cloud & Ops
 Practices  
 TDD • Functional Programming • DDD • CQRS • Event Storming
 
+### Featured
+- [spring-boot-kafka-streams-interactive-queries-example](https://github.com/fdelsert/spring-boot-kafka-streams-interactive-queries-example) – Kafka Streams Interactive Queries in a Spring Boot application
+
+### Side projects – iOS apps <img src="https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white" alt="Swift" /> <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat&logo=swift&logoColor=white" alt="SwiftUI" />
+- [Pizyne](https://pizyne.frederic-delsert.com) – pool maintenance assistant (iOS, 2026)
+- [MemoSwap](https://memoswap.frederic-delsert.com) – memory board game for iPhone & iPad (2020)
 ### Elsewhere
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=flat&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/1001248/fdelsert)  
-[MemoSwap – my iOS/iPadOS board game](https://memoswap.frederic-delsert.com) <img src="https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white" alt="Swift" />
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=flat&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/1001248/fdelsert)
+
